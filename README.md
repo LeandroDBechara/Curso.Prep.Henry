@@ -1,49 +1,28 @@
-<img  src='./logo.png' height='70px'>
+# Henry Prep Course (fork)
 
-## Introducción
+Fork of the JavaScript preparation course by [Henry](https://www.soyhenry.com), kept as study material. The lessons and exercises were written by Henry's team and are in Spanish. The exercises in this copy are unsolved.
 
-# Modulo 0 - Prep
+## Contents
 
-* [00 - Primeros Pasos](./00-PrimerosPasos)
-* [01 - Git](./01-Git)
-* [02 - I - Introducción a Javascript: Variables, tipos de datos y funciones](./02-JS-I)
-* [03 - II- Flujos de control, operadores de comparación, bucles for](./03-JS-II)
-* [04 - III - continuación de bucles for y Arrays](./04-JS-III)
-* [05 - IV - Objetos](./05-JS-IV)
-* [06 - V - Clases y prototype](./06-JS-V)
-* [07 - VI - Callbacks](./07-JS-VI)
-* [08 - HTML](./08-HTML)
-* [09 - CSS](./09-CSS-Positioning)
-* Henry Challenge => [Inscribite acá para rendir](https://challenge.prep.soyhenry.com/)
+| Module | Topic |
+|---|---|
+| [00](./00-PrimerosPasos) | First steps |
+| [01](./01-Git) | Git and GitHub |
+| [02](./02-JS-I) | JavaScript I: variables, data types and functions |
+| [03](./03-JS-II) | JavaScript II: control flow, comparison operators and `for` loops |
+| [04](./04-JS-III) | JavaScript III: arrays |
+| [05](./05-JS-IV) | JavaScript IV: objects |
+| [06](./06-JS-V) | JavaScript V: classes and prototypes |
+| [07](./07-JS-VI) | JavaScript VI: callbacks |
+| [08](./08-HTML) | HTML |
+| [09](./09-CSS-Positioning) | CSS |
+| [10](./10-JS-Extra-Homeworks) | Extra JavaScript exercises |
 
-## Conceptos:
+## Running the exercises
 
-* [Expressions vs Statements](./JS-conceptos/Statements-Expressions/)
-
-## Clases de Repaso (Henry Heroes)
-
-Estudiantes mas avanzados de la carrera resuelven los ejercicios en vivo en formato webinar.
-[Acá podes](https://docs.google.com/spreadsheets/d/e/2PACX-1vQwV-pEgWuxqI1B3pdVI0lbeqPB0a6LHPk6-DQlifDdX9Rue_Ul4YTOxoOg-hhofv6U0f32OoXOU2Wf/pubhtml) ver el calendario de las clases y las grabaciones.
-
-## Homeworks
-
-__IMPORTANTE:__ Para ejecutar los tests de cada homework tenes que pararte en la carpeta donde clonaste tu repo (es decir la carpeta donde está este `README.md`) y ejecutar el siguiente comando:
-
-`npm install`
-
-Esto instalará todas las dependencias necesarias (lo tenés que hacer una sóla vez), una vez terminado y cada vez que quieras ver cuantos tests pasaste ejecutá:
-
-```
-npm test {nombre del homework}.test.js
+```bash
+npm install
+npm test JSI.test.js
 ```
 
-Por ejemplo, para ejecutar los tests del homework 02, ejecutar: `npm test JSII.test.js`
-el del homework 01: `npm test JSI.test.js`
-y así.
-
-> No todos los homeworks tiene tests, está detallado en la descripción de cada uno.
-
-# La Carrera
-
-Si querés saber más sobre la carrera, mirá este video:
-<iframe src="https://player.vimeo.com/video/426051769" width="640" height="360" frameborder="0" allow="autoplay; fullscreen" allowfullscreen></iframe>
+The JavaScript modules have Jest tests, from `JSI.test.js` to `JSVI.test.js`, plus `JSX.test.js` for the extra exercises.
